@@ -14,37 +14,37 @@ This sample demonstrates how to change the orientation of column header text in 
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
-- Visual Studio 2026 (or Visual Studio 2022 with .NET 10 support) or Visual Studio Code
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-This is a Blazor Web App (Interactive Server render mode) targeting `net10.0` and using Syncfusion Blazor 35.2.15 packages.
+**Visual Studio 2026**:
 
-**Visual Studio**
+* Checkout this project to a location in your disk.
+* Open the project (`RotateHeaderText.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-1. Clone or download this repository.
-2. Open the `RotateHeaderText.csproj` project file.
-3. Restore all NuGet packages and build.
-4. Run the application using `Ctrl+F5`.
+**Visual Studio Code**:
 
-**Visual Studio Code / command line**
-
-1. Open the repository folder in a terminal.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `RotateHeaderText.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-2. Open the local application URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `Components/Pages/Home.razor` — contains the Syncfusion Blazor `SfGrid` implementation and the column definitions that demonstrate changing DataGrid header text orientation through custom CSS styling.
-- `wwwroot/orientation.js` — sets the header height to match the rotated header text.
-- `Components/App.razor` — root component with the Syncfusion theme and script references.
-- `Program.cs` — registers Blazor services and Syncfusion Blazor.
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
