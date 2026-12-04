@@ -18,7 +18,7 @@
     }
 </style>
 @code{
-    public List<Order> Orders { get; set; }
+    public List<Order> Orders { get; set; } = new();
     public bool InitialRender = false;
     public void Created()
     {
@@ -45,7 +45,7 @@
     public class Order
     {
         public int? OrderID { get; set; }
-        public string CustomerID { get; set; }
+        public string? CustomerID { get; set; }
         public DateTime? OrderDate { get; set; }
         public double? Freight { get; set; }
     }

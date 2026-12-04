@@ -14,36 +14,37 @@ This sample demonstrates how to change the orientation of column header text in 
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+- Visual Studio 2026 (or Visual Studio 2022 with .NET 10 support) or Visual Studio Code
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+This is a Blazor Web App (Interactive Server render mode) targeting `net10.0` and using Syncfusion Blazor 35.2.15 packages.
+
+**Visual Studio**
 
 1. Clone or download this repository.
-2. Open the solution file located in the `RotateHeaderText` project folder.
-3. Restore all NuGet packages.
-4. Set the `RotateHeaderText` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+2. Open the `RotateHeaderText.csproj` project file.
+3. Restore all NuGet packages and build.
+4. Run the application using `Ctrl+F5`.
 
-**Visual Studio Code**
+**Visual Studio Code / command line**
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory containing the application project file.
+1. Open the repository folder in a terminal.
 
 ```bash
 dotnet restore
 dotnet run
 ```
 
-4. Open the local application URL displayed in the terminal after the application starts.
+2. Open the local application URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
-- `RotateHeaderText/RotateHeaderText/Pages/Index.razor` — contains the Syncfusion Blazor `SfGrid` implementation and the column definitions that demonstrate changing DataGrid header text orientation through custom CSS styling.
+- `Components/Pages/Home.razor` — contains the Syncfusion Blazor `SfGrid` implementation and the column definitions that demonstrate changing DataGrid header text orientation through custom CSS styling.
+- `wwwroot/orientation.js` — sets the header height to match the rotated header text.
+- `Components/App.razor` — root component with the Syncfusion theme and script references.
+- `Program.cs` — registers Blazor services and Syncfusion Blazor.
 
 ## Support and Feedback
 
